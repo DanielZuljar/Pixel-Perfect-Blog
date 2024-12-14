@@ -1,0 +1,16 @@
+#fireflower-blog-image {
+    width: 15%;
+    height: auto;
+}
+
+#legendofzelda-blog-image {
+    width: 35%;
+    height: auto;
+}
+
+.image {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 50%;
+}
