@@ -13,6 +13,16 @@
     height: auto;
 }
 
+#verhaallijn-image {
+    width: 45%;
+    height: auto;
+}
+
+#hoe-kun-je-vragen-image {
+    width: 45%;
+    height: auto;
+}
+
 .image {
     display: block;
     margin-left: auto;
