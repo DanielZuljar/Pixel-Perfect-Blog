@@ -1,0 +1,26 @@
+header {
+    background-color: rgb(39, 37, 37, 0.76);
+    border-bottom: 3px solid #d1b254;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    padding: 10px 0;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+}
+
+ul {
+    background-color: #2d2d2d;
+    padding: 0;
+    display: flex;
+    justify-content: space-between
+}
+
+li a {
+    padding: 10px 20px;
+    color: #d1b254;
+    text-decoration: none;
+}
