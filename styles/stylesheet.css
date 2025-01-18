@@ -1,6 +1,7 @@
 #fireflower-blog-image {
     width: 15%;
     height: auto;
+    justify-content: center;
 }
 
 #legendofzelda-blog-image {
