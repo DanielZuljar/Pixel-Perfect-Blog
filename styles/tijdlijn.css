@@ -67,7 +67,7 @@ body {
 }
 
 .tijdlijn ul li:nth-child(even) div {
-    left: calc(-400px - 45px + 6px);
+    left: -465px;
     transform: translateX(-200px);
 }
 

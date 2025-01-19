@@ -12,6 +12,10 @@ header {
     z-index: 1000;
 }
 
+body {
+    padding: 70px;
+}
+
 ul {
     background-color: #2d2d2d;
     padding: 0;
