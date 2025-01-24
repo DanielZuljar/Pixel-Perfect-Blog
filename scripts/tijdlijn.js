@@ -20,3 +20,8 @@ function call_back(){
 window.onload = call_back;
 window.onresize = call_back;
 window.onscroll = call_back;
+
+document.addEventListener('DOMContentLoaded', () => {
+    element_in_view();
+    call_back();
+});
