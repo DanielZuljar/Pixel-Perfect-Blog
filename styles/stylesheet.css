@@ -4,6 +4,18 @@ body {
     padding: 70px;
 }
 
+ul {
+    display: flex;
+    justify-content: center;
+    padding: 0;
+    margin: 0;
+    list-style-type: none;
+}
+
+li {
+    margin: 0 20px;
+}
+
 header {
     background-color: rgb(39, 37, 37, 0.76);
     border-bottom: 3px solid #d1b254;
@@ -18,34 +30,16 @@ header {
     z-index: 1000;
 }
 #fireflower-blog-image {
-    width: 15%;
+    display: flex;
+    width: 20%;
     height: auto;
     justify-content: center;
 }
 
 #legendofzelda-blog-image {
-    width: 30%;
-    height: auto;
-}
-
-#inpixpe-leerdoelen-image {
-    width: 30%;
-    height: auto;
-}
-
-#verhaallijn-image {
-    width: 45%;
-    height: auto;
-}
-
-#hoe-kun-je-vragen-image {
-    width: 45%;
-    height: auto;
-}
-
-.image {
     display: flex;
-    margin-left: auto;
-    margin-right: auto;
-    width: 50%;
+    width: 30%;
+    height: auto;
+    justify-content: center;
+    padding: 20px;
 }

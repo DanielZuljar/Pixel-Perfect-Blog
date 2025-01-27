@@ -1,5 +1,5 @@
 body {
-    background-color: #606c38;
+    background-color: #819e29;
 }
 
 header {
@@ -31,4 +31,11 @@ li a {
     padding: 10px 20px;
     color: #d1b254;
     text-decoration: none;
+}
+
+#fireflower-blog-image {
+    display: flex;
+    width: 40%;
+    height: auto;
+    justify-content: center;
 }
