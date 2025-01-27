@@ -5,11 +5,26 @@ body {
     background: #819e29;
     color: #fff;
     overflow-x: hidden;
+    padding-top: 90px;
+}
+
+header {
+    background-color: rgb(39, 37, 37, 0.76);
+    border-bottom: 3px solid #d1b254;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    padding: 10px 0;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
 }
 
 .titel {
-    background-color: #012c40;
-    padding: 40px;
+    background-color: #bfb842;
+    padding: 20px;
     text-align: center;
 }
 
@@ -51,45 +66,46 @@ body {
     z-index: -1;
 }
 
-.tijdlijn ul li div {
+.tijdlijn ul li article {
     position: relative;
     bottom: 0;
     width: 400px;
     padding: 15px;
-    background-color: #ddc343;
+    background-color: #1f5124;
+    border-radius: 10px; /* Ronde hoeken toegevoegd */
     transition: all 0.5s;
     opacity: 0;
 }
 
-.tijdlijn ul li:nth-child(odd) div {
+.tijdlijn ul li:nth-child(odd) article {
     left: 45px;
     transform: translateX(200px);
 }
 
-.tijdlijn ul li:nth-child(even) div {
+.tijdlijn ul li:nth-child(even) article {
     left: -465px;
     transform: translateX(-200px);
 }
 
 .tijdlijn ul li.in-view:after {
-    background-color: #f45b69;
+    background-color: #b3a61f;
 }
 
-.tijdlijn ul li.in-view div {
+.tijdlijn ul li.in-view article {
     transform: none !important;
     opacity: 1;
 }
 
-@media screen and (max-width: 900px){
+@media screen and (max-width: 900px) {
     .tijdlijn ul li {
         margin-left: 20px;
     }
 
-    .tijdlijn ul li div {
-        width: calc(100vw - 90px)
+    .tijdlijn ul li article {
+        width: calc(100vw - 90px);
     }
 
-    .tijdlijn ul li:nth-child(even) div {
-        left: 45px
+    .tijdlijn ul li:nth-child(even) article {
+        left: 45px;
     }
 }

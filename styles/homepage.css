@@ -1,5 +1,12 @@
 body {
     background-color: #819e29;
+    margin: 10px;
+    padding: 70px;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
 }
 
 header {
@@ -16,10 +23,6 @@ header {
     z-index: 1000;
 }
 
-body {
-    padding: 70px;
-}
-
 ul {
     background-color: #2d2d2d;
     padding: 0;
@@ -33,9 +36,10 @@ li a {
     text-decoration: none;
 }
 
-#fireflower-blog-image {
+#logo-image {
     display: flex;
     width: 40%;
     height: auto;
     justify-content: center;
+    padding: 20px;
 }

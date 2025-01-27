@@ -34,11 +34,19 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         }
 
-        // Update de laatste scrollpositie
-        lastScrollTop = currentScrollTop <= 0 ? 0 : currentScrollTop; // Voorkomt negatieve waarden
+        // Update scrollpositie
+        lastScrollTop = currentScrollTop <= 0 ? 0 : currentScrollTop;
     }
 
-    // Debounce-functie om de prestaties te verbeteren
+    // Functie om de in-view class toe te voegen bij het laden
+    function add_in_view_on_load() {
+        items.forEach(item => {
+            if (element_in_view(item)) {
+                item.classList.add("in-view");
+            }
+        });
+    }
+
     function debounce(func, wait) {
         let timeout;
         return function (...args) {
@@ -47,11 +55,12 @@ document.addEventListener('DOMContentLoaded', () => {
         };
     }
 
-    // Event listeners voor scroll, resize en initialisatie
     window.addEventListener('scroll', debounce(call_back, 100)); // Scrollen
     window.addEventListener('resize', call_back); // Aanpassing van venster
-    window.addEventListener('load', call_back); // Pagina geladen
+    window.addEventListener('load', () => {
+        call_back();
+        add_in_view_on_load(); // Voeg 'in-view' toe bij het laden van de pagina
+    }); // Pagina geladen
 
-    // Eerste check bij het laden van de pagina
     call_back();
 });
