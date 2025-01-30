@@ -45,11 +45,11 @@ header {
     background-color: #fff;
 }
 
-.tijdlijn time {
-    display: block;
+/* Nieuwe stijl voor de weeknummers */
+.tijdlijn article p:first-child {
     font-size: 22px;
-    margin-bottom: 8px;
     font-weight: 700;
+    margin-bottom: 8px;
 }
 
 .tijdlijn ul li:after {

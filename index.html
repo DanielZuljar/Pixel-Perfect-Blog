@@ -1,22 +1,24 @@
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Inloggen</title>
+    <link rel="stylesheet" href="styles/inlogpagina.css">
 </head>
 
+<body>
 <header>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/3.1.9-1/crypto-js.js"></script>
     <script src="scripts/inlogpagina.js"></script>
 </header>
 
-<body>
-<section>
-    <label for="code">Voer de code in:</label>
-    <input type="password" id="code" name="code" placeholder="Code">
-    <button id="checkButton">Check</button>
-</section>
+    <section>
+        <label for="code">Voer de code in:</label>
+        <input type="password" id="code" name="code" placeholder="Code">
+        <button id="checkButton">Check</button>
+    </section>
 
-<p id="errorMessage" style="color: red; display: none;">Foute code, probeer het opnieuw.</p>
+    <p id="errorMessage">Foute code, probeer het opnieuw.</p>
 </body>
 </html>
